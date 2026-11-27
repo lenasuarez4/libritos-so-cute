@@ -2,3 +2,4 @@ Flask
 oracledb
 python-dotenv
 Werkzeug
+gunicorn
