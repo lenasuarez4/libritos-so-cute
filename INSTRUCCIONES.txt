@@ -1,0 +1,30 @@
+LIBRITOS SO CUTE - VERSION WEB CON LOGIN ORACLE
+
+CONTENIDO
+- app.py: servidor Flask, autenticación y endpoints de consulta Oracle.
+- conexion.py: conexión Oracle por variables de entorno.
+- templates/libritos.html: interfaz original adaptada para validar sesión en Flask.
+- .env.example: ejemplo de variables; renómbralo a .env y completa tus datos localmente.
+- requirements.txt: dependencias.
+
+INSTALACIÓN
+1. Conserva una copia de seguridad de tus archivos actuales.
+2. Copia app.py y conexion.py en tu carpeta practica (puedes reemplazar app.py).
+3. Crea la carpeta templates si no existe.
+4. Copia templates/libritos.html dentro de tu carpeta practica/templates/.
+5. Conserva tu .env real en la carpeta practica; NO lo compartas ni lo subas a GitHub.
+6. Instala: pip install -r requirements.txt
+7. Ejecuta: python app.py
+8. Abre: http://127.0.0.1:5000
+9. Inicia sesión con el usuario que creaste en Oracle (servicio) y su contraseña.
+
+IMPORTANTE
+- El login ahora consulta USUARIOS en Oracle y verifica PASSWORD_HASH con Werkzeug.
+- Se quitaron las credenciales ficticias del login del HTML.
+- Se agregaron endpoints GET /api/datos/libros, lectores, ejemplares, prestamos,
+  devoluciones, donaciones, movimientos y usuarios (con permisos por rol).
+- La interfaz original aún conserva almacenamiento local para las operaciones de
+  los módulos. Por tanto, NO afirmes que altas, ediciones y eliminaciones ya se
+  guardan en Oracle: falta conectar esos formularios a endpoints CRUD.
+- Este servidor es local; para acceso desde Internet hay que desplegarlo en hosting
+  y configurar HTTPS, variables secretas y servidor de producción.
