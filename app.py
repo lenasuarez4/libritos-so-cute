@@ -29,13 +29,13 @@ def requiere_login(func):
 
 @app.get("/")
 def inicio():
-    return render_template("libritos.html")
+    return render_template("index.html")
 
 
 @app.get("/biblioteca")
 @requiere_login
 def biblioteca():
-    return render_template("libritos.html")
+    return render_template("index.html")
 
 
 @app.post("/login")
